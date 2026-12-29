@@ -1,5 +1,9 @@
 # Operator 40
 
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-0070BA?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?business=info%40daniele-michelin.com&currency_code=EUR&no_recurring=1)
+
+If this project helps you, you can support it with a **one-time donation** via PayPal (info@daniele-michelin.com). No subscription.
+
 **Fitness coach for over-40. 15 minutes a day to lose belly fat and tone up — PWA + iOS + Android.**
 
 Military dark UI (`INK`/`OLIVE`/`BLAZE`/`KHAKI`/`PAPER`), 18 programs (A–M + N,O,P belly + Q), **22 AI-tracked exercises**, adaptive camp, Apple Health import, NEFFEX offline music, **on-device AI coach** with camera, **push notifications that work with the app closed**.
